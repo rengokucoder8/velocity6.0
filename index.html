@@ -1622,10 +1622,20 @@
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ fullName: fullName, phone: phone, interestedIn: interestedIn }),
           })
-            .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+            .then(function (r) {
+              return r.text().then(function (txt) {
+                var parsed = {};
+                try { parsed = txt ? JSON.parse(txt) : {}; } catch (_) {}
+                return { ok: r.ok, status: r.status, d: parsed, raw: txt };
+              });
+            })
             .then(function (res) {
               if (!res.ok || !res.d.registration) {
-                regSubmitError.textContent = res.d.error || 'Could not save your participation details.';
+                regSubmitError.textContent =
+                  res.d.error ||
+                  (res.status === 404
+                    ? 'Backend route /api/registrations not found (404). Make sure api/registrations.ts is in your GitHub repo root and redeploy on Vercel.'
+                    : 'Server error (' + res.status + '). Check Vercel Functions logs and make sure RESEND_API_KEY is set.');
                 regSubmitError.classList.remove('is-hidden');
                 return;
               }
@@ -1639,8 +1649,9 @@
               changeToggleBtn.classList.remove('is-hidden');
               changeSentMsg.classList.add('is-hidden');
             })
-            .catch(function () {
-              regSubmitError.textContent = 'Network error while saving your details. Please try again.';
+            .catch(function (err) {
+              regSubmitError.textContent =
+                'Could not reach /api/registrations (' + (err && err.message ? err.message : 'network error') + ').';
               regSubmitError.classList.remove('is-hidden');
             })
             .finally(function () {
@@ -1690,15 +1701,32 @@
               message: msg,
             }),
           })
-            .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+            .then(function (r) {
+              return r.text().then(function (txt) {
+                var parsed = {};
+                try { parsed = txt ? JSON.parse(txt) : {}; } catch (_) {}
+                return { ok: r.ok, status: r.status, d: parsed };
+              });
+            })
             .then(function (res) {
-              if (!res.ok) { setErr('change-err', res.d.error || 'Could not send your request.'); return; }
+              if (!res.ok) {
+                setErr(
+                  'change-err',
+                  res.d.error ||
+                    (res.status === 404
+                      ? 'Backend route /api/registrations/change not found (404). Make sure api/registrations/change.ts is in your repo.'
+                      : 'Server error (' + res.status + '). Check Vercel Functions logs and RESEND_API_KEY.')
+                );
+                return;
+              }
               changeText.value = '';
               changeForm.classList.add('is-hidden');
               changeToggleBtn.classList.remove('is-hidden');
               changeSentMsg.classList.remove('is-hidden');
             })
-            .catch(function () { setErr('change-err', 'Network error while sending your request.'); })
+            .catch(function (err) {
+              setErr('change-err', 'Could not reach /api/registrations/change (' + (err && err.message ? err.message : 'network error') + ').');
+            })
             .finally(function () {
               changeSendBtn.disabled = false;
               changeSendBtn.textContent = 'Send request';
