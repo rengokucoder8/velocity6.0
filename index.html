@@ -1045,9 +1045,10 @@
       (function () {
         'use strict';
 
-        // IMPORTANT: No private API keys or database credentials are stored in this static HTML file.
-        // Set BACKEND_BASE_URL to your deployed server origin (for example, your published AI Studio app URL)
-        // so participation forms and change requests are saved to the database and emailed automatically.
+        // Keep BACKEND_BASE_URL empty when hosted on Vercel alongside /api/*.ts
+        // so forms automatically call your same-origin serverless backend.
+        // Private keys (RESEND_API_KEY, RESEND_FROM_EMAIL) belong in Vercel
+        // Settings > Environment Variables — never inside this HTML file.
         const BACKEND_BASE_URL = '';
 
         const EASE = 'cubic-bezier(0.2, 0.8, 0.2, 1)';
@@ -1614,12 +1615,6 @@
           if (!interestedIn) { setErr('err-interested', 'Please write what you are interested in.'); ok = false; } else setErr('err-interested', '');
           if (!ok) return;
 
-          if (!BACKEND_BASE_URL) {
-            regSubmitError.textContent = 'Form submission requires a live backend server. Set BACKEND_BASE_URL inside this file to connect it to your server — API keys are intentionally not stored in static HTML.';
-            regSubmitError.classList.remove('is-hidden');
-            return;
-          }
-
           regSubmitBtn.disabled = true;
           regSubmitBtn.textContent = 'Submitting…';
           fetch(BACKEND_BASE_URL.replace(/\/$/, '') + '/api/registrations', {
@@ -1682,11 +1677,6 @@
           if (!msg) { setErr('change-err', 'Please write whatever you want to change or add.'); return; }
           if (msg.length > 1000) { setErr('change-err', 'Please keep your message under 1000 characters.'); return; }
           setErr('change-err', '');
-
-          if (!BACKEND_BASE_URL) {
-            setErr('change-err', 'Sending change requests requires a live backend server.');
-            return;
-          }
 
           changeSendBtn.disabled = true;
           changeSendBtn.textContent = 'Sending…';
