@@ -1,0 +1,1720 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velocity 6.0 — New Year Evening</title>
+    <meta
+      name="description"
+      content="Velocity 6.0 — New Year evening, 7 p.m. to 9 p.m. at Kshijtij Apartments. Contact: +91 9883339684."
+    />
+    <meta property="og:title" content="Velocity 6.0 — New Year Evening" />
+    <meta
+      property="og:description"
+      content="Velocity 6.0 — New Year evening, 7 p.m. to 9 p.m. at Kshijtij Apartments."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#110A2A" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 24'%3E%3Crect width='26' height='24' fill='%23110A2A'/%3E%3Cpolygon points='13,1 25,23 1,23' fill='%23F4F0FF'/%3E%3Ccircle cx='13' cy='15.2' r='3.4' fill='%23110A2A'/%3E%3Ccircle cx='14.4' cy='14.4' r='3' fill='%23F4F0FF'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --night: #110A2A;
+        --ink: #F4F0FF;
+        --soft: rgba(232, 226, 255, 0.78);
+        --ember: #FF9A3C;
+        --ember-ink: #1A0B05;
+        --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+        --artH: calc(100vw * 1520 / 2688);
+        --sheet: url('https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261029_023917_156ac3d3-e103-4a95-947d-07554914ab0b.png&w=1024&q=85');
+      }
+
+      *, *::before, *::after { box-sizing: border-box; }
+
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: var(--night);
+        color: var(--ink);
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+
+      .is-hidden { display: none !important; }
+
+      /* Fixed top nav */
+      .hm-nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 64px;
+        padding: 0 2.2vw;
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        align-items: center;
+        z-index: 50;
+        background: linear-gradient(to bottom, rgba(17, 10, 42, 0.55), transparent);
+      }
+
+      .hm-nav-left {
+        display: flex;
+        align-items: center;
+        gap: 5.6vw;
+        justify-self: start;
+      }
+
+      .hm-nav-right {
+        display: flex;
+        align-items: center;
+        gap: 2.6vw;
+        justify-self: end;
+      }
+
+      .hm-nav-logo {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 26px;
+        height: 24px;
+        justify-self: center;
+        background: none;
+        border: 0;
+        padding: 0;
+        cursor: pointer;
+      }
+
+      .hm-nav-link {
+        background: none;
+        border: 0;
+        padding: 6px 0;
+        font-family: 'Inter', sans-serif;
+        font-weight: 500;
+        font-size: 12px;
+        color: rgba(244, 240, 255, 0.82);
+        text-decoration: none;
+        white-space: nowrap;
+        flex-shrink: 0;
+        cursor: pointer;
+        transition: color 0.25s var(--ease);
+      }
+
+      .hm-nav-link:hover, .hm-nav-link:focus-visible { color: #FFFFFF; }
+
+      .hm-nav-tickets {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 9px 14px;
+        border: 1px solid rgba(244, 240, 255, 0.6);
+        border-radius: 2px;
+        background: transparent;
+        color: var(--ink);
+        font-family: 'Inter', sans-serif;
+        font-weight: 500;
+        font-size: 12px;
+        line-height: 1;
+        text-decoration: none;
+        white-space: nowrap;
+        flex-shrink: 0;
+        cursor: pointer;
+        transition: background-color 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease);
+      }
+
+      .hm-nav-tickets:hover, .hm-nav-tickets:focus-visible {
+        background: #FFFFFF;
+        color: var(--night);
+        border-color: #FFFFFF;
+      }
+
+      /* Smooth scroller */
+      .hm-scroller {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        will-change: transform;
+        background: var(--night);
+      }
+
+      .hm-scene {
+        position: relative;
+        height: var(--artH);
+        width: 100%;
+        overflow-x: clip;
+        background: var(--night);
+      }
+
+      .hm-scene--hero { overflow: clip; }
+
+      .hm-art {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: var(--artH);
+        transform-origin: center top;
+        will-change: transform;
+      }
+
+      .hm-art-bg {
+        position: absolute;
+        inset: 0;
+        background: var(--img) center / 100% 100% no-repeat;
+      }
+
+      /* Seam bands */
+      .hm-seam {
+        position: relative;
+        height: 0;
+        z-index: 10;
+        pointer-events: none;
+      }
+
+      .hm-band {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100vw;
+        aspect-ratio: 2688 / 1152;
+        transform: translateY(-50%);
+      }
+
+      .hm-band-img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: fill;
+        z-index: 1;
+        display: block;
+        pointer-events: none;
+        user-select: none;
+      }
+
+      /* Falls & particles */
+      .hm-fall {
+        position: absolute;
+        pointer-events: none;
+        mix-blend-mode: screen;
+        -webkit-mask-image:
+          linear-gradient(to right, transparent, black 22%, black 78%, transparent),
+          linear-gradient(to bottom, transparent, black 12%, black 82%, transparent);
+        -webkit-mask-composite: source-in;
+        mask-image:
+          linear-gradient(to right, transparent, black 22%, black 78%, transparent),
+          linear-gradient(to bottom, transparent, black 12%, black 82%, transparent);
+        mask-composite: intersect;
+      }
+
+      .hm-seam .hm-fall {
+        z-index: 0;
+        mix-blend-mode: normal;
+        -webkit-mask-image:
+          linear-gradient(to right, transparent, black 16%, black 84%, transparent),
+          linear-gradient(to bottom, transparent, black 8%, black 92%, transparent);
+        mask-image:
+          linear-gradient(to right, transparent, black 16%, black 84%, transparent),
+          linear-gradient(to bottom, transparent, black 8%, black 92%, transparent);
+      }
+
+      .hm-dust {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        mix-blend-mode: screen;
+      }
+
+      /* Glows */
+      .hm-glow {
+        position: absolute;
+        aspect-ratio: 1 / 1;
+        transform: translate(-50%, -50%);
+        border-radius: 50%;
+        pointer-events: none;
+        mix-blend-mode: screen;
+        background: radial-gradient(closest-side, rgba(255, 150, 60, 0.7), rgba(255, 110, 40, 0.22) 50%, transparent);
+        animation: hm-flicker 2.8s steps(1, end) infinite;
+      }
+
+      .hm-glow--cold {
+        background: radial-gradient(closest-side, rgba(150, 235, 255, 0.6), rgba(110, 190, 255, 0.2) 50%, transparent);
+        animation: hm-breathe 3.8s ease-in-out infinite;
+      }
+
+      .hm-mist {
+        position: absolute;
+        transform: translate(-50%, -50%);
+        border-radius: 50%;
+        pointer-events: none;
+        mix-blend-mode: screen;
+        background: radial-gradient(closest-side, rgba(170, 235, 255, 0.55), rgba(120, 200, 255, 0.18) 55%, transparent);
+        animation: hm-breathe 4.6s ease-in-out infinite;
+      }
+
+      .hm-moonglow {
+        position: absolute;
+        aspect-ratio: 1 / 1;
+        transform: translate(-50%, -50%);
+        border-radius: 50%;
+        pointer-events: none;
+        mix-blend-mode: screen;
+        background: radial-gradient(closest-side, transparent 62%, rgba(255, 226, 170, 0.32) 70%, rgba(190, 150, 255, 0.12) 85%, transparent);
+        animation: hm-breathe 6s ease-in-out infinite;
+      }
+
+      @keyframes hm-flicker {
+        0% { opacity: 1; } 11% { opacity: 0.78; } 23% { opacity: 1; }
+        37% { opacity: 0.86; } 52% { opacity: 1; } 64% { opacity: 0.7; }
+        78% { opacity: 0.95; } 90% { opacity: 0.82; } 100% { opacity: 1; }
+      }
+
+      @keyframes hm-breathe {
+        0%, 100% { transform: translate(-50%, -50%) scale(1); filter: brightness(1); }
+        50% { transform: translate(-50%, -50%) scale(1.08); filter: brightness(1.25); }
+      }
+
+      /* Sprites */
+      .hm-ghost {
+        position: absolute;
+        top: 0;
+        left: 0;
+        pointer-events: none;
+        will-change: transform;
+        filter: drop-shadow(0 0 10px rgba(170, 235, 255, 0.45));
+        background-image: var(--sheet);
+        background-repeat: no-repeat;
+      }
+
+      .hm-bat {
+        position: absolute;
+        top: 0;
+        left: 0;
+        pointer-events: none;
+        will-change: transform;
+        aspect-ratio: 203 / 221;
+        background-repeat: no-repeat;
+        background-image: var(--sheet);
+        background-size: 504.4335% 311.3122%;
+        background-position: 4.9939% 83.2976%;
+      }
+
+      .hm-bat.is-down {
+        background-size: 525.1282% 311.3122%;
+        background-position: 36.0676% 83.2976%;
+      }
+
+      /* Hero title — Oswald with bottom-to-top white gradient */
+      .hm-hero-copy {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: calc(var(--artH) * 0.085);
+        z-index: 6;
+        text-align: center;
+        pointer-events: none;
+        will-change: transform;
+      }
+
+      .hm-hero-h1 {
+        margin: 0;
+        font-family: 'Oswald', sans-serif;
+        font-weight: 500;
+        font-size: clamp(46px, 6.4vw, 124px);
+        line-height: 1;
+        letter-spacing: calc(var(--ls, 0.42em) + var(--lsx, 0em));
+        padding-left: var(--ls, 0.42em);
+        overflow: hidden;
+        filter: drop-shadow(0 0 28px rgba(120, 90, 255, 0.45));
+        white-space: nowrap;
+      }
+
+      .hm-hero-h1 > span {
+        display: inline-block;
+        will-change: transform;
+        background: linear-gradient(
+          to top,
+          rgba(130, 198, 255, 0.92) 0%,
+          rgba(202, 186, 255, 0.96) 44%,
+          #FFFFFF 100%
+        );
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .hm-hero-sub {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: calc(var(--artH) * 0.335);
+        margin: 0;
+        font-family: 'Oswald', sans-serif;
+        font-weight: 500;
+        font-size: clamp(12px, 1.18vw, 22px);
+        letter-spacing: 0.62em;
+        padding-left: 0.62em;
+        color: #FFFFFF;
+        white-space: nowrap;
+      }
+
+      /* Section copy */
+      .hm-copy {
+        position: absolute;
+        max-width: 520px;
+        z-index: 12;
+        color: var(--ink);
+      }
+
+      .hm-copy--finale {
+        left: 50%;
+        transform: translateX(-50%);
+        top: 30%;
+        width: 60%;
+        max-width: 780px;
+        text-align: center;
+      }
+
+      .hm-copy h2 {
+        margin: 0;
+        font-family: 'Inter', sans-serif;
+        font-weight: 600;
+        font-size: clamp(30px, 3.4vw, 60px);
+        line-height: 1.04;
+        letter-spacing: -0.025em;
+        color: var(--ink);
+      }
+
+      .hm-copy--finale h2 { font-size: clamp(34px, 4.4vw, 78px); }
+
+      .hm-rule {
+        display: block;
+        width: 150px;
+        height: 1px;
+        background: rgba(244, 240, 255, 0.45);
+        margin: 20px 0 22px;
+        transform-origin: left center;
+      }
+
+      .hm-copy--finale .hm-rule {
+        margin: 20px auto 22px;
+        transform-origin: center center;
+      }
+
+      .hm-copy h3 {
+        margin: 22px 0 8px;
+        font-family: 'Inter', sans-serif;
+        font-weight: 600;
+        font-size: 15px;
+        line-height: 1.3;
+        color: var(--ink);
+      }
+
+      .hm-copy .hm-after-rule { margin-top: 0; }
+
+      .hm-copy p {
+        margin: 0;
+        font-family: 'Inter', sans-serif;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 1.55;
+        color: var(--soft);
+        max-width: 52ch;
+      }
+
+      .hm-copy p + p { margin-top: 10px; }
+
+      .hm-phone-link {
+        color: #FFFFFF;
+        text-decoration: none;
+        transition: color 0.25s ease;
+      }
+
+      .hm-phone-link:hover { color: var(--ember); }
+
+      .hm-ln { display: block; overflow: hidden; }
+      .hm-ln > span { display: block; will-change: transform; }
+
+      /* Buttons */
+      .hm-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        height: 38px;
+        padding: 0 18px;
+        margin-top: 22px;
+        background: #FFFFFF;
+        color: var(--night);
+        border: 1px solid #FFFFFF;
+        border-radius: 2px;
+        font-family: 'Inter', sans-serif;
+        font-weight: 600;
+        font-size: 12.5px;
+        line-height: 1;
+        text-decoration: none;
+        white-space: nowrap;
+        cursor: pointer;
+        transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s var(--ease);
+      }
+
+      .hm-btn:hover, .hm-btn:focus-visible {
+        background: var(--ember);
+        border-color: var(--ember);
+        color: var(--ember-ink);
+        transform: translateY(-2px);
+      }
+
+      .hm-btn:disabled { opacity: 0.65; cursor: not-allowed; transform: none; }
+
+      .hm-btn--ghost {
+        background: rgba(17, 10, 42, 0.48);
+        backdrop-filter: blur(2px);
+        -webkit-backdrop-filter: blur(2px);
+        color: var(--ink);
+        border: 1px solid rgba(244, 240, 255, 0.72);
+      }
+
+      .hm-btn--ghost:hover, .hm-btn--ghost:focus-visible {
+        background: var(--ember);
+        border-color: var(--ember);
+        color: var(--ember-ink);
+      }
+
+      .hm-btn-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+      }
+
+      /* Cursor lantern */
+      .hm-lamp {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 520px;
+        height: 520px;
+        border-radius: 50%;
+        pointer-events: none;
+        z-index: 40;
+        mix-blend-mode: screen;
+        background: radial-gradient(closest-side, rgba(255, 170, 90, 0.16), rgba(255, 140, 70, 0.06) 55%, transparent);
+        will-change: transform;
+        display: none;
+      }
+
+      @media (pointer: fine) { .hm-lamp { display: block; } }
+
+      .hm-nav-link:focus-visible,
+      .hm-nav-tickets:focus-visible,
+      .hm-nav-logo:focus-visible,
+      .hm-btn:focus-visible {
+        outline: 2px solid var(--ember);
+        outline-offset: 3px;
+      }
+
+      /* Register view */
+      .v6-reg-wrap {
+        min-height: 100svh;
+        display: flex;
+        flex-direction: column;
+        background: var(--night);
+      }
+
+      .hm-subpage {
+        flex: 1;
+        background:
+          radial-gradient(ellipse 80% 55% at 50% 0%, rgba(74, 48, 138, 0.36), transparent 65%),
+          radial-gradient(ellipse 50% 40% at 85% 90%, rgba(255, 154, 60, 0.12), transparent 70%),
+          var(--night);
+        color: var(--ink);
+        padding: 78px 20px 44px;
+      }
+
+      .v6-reg-inner { max-width: 560px; margin: 0 auto; width: 100%; }
+
+      .v6-back-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 20px;
+        background: none;
+        border: 0;
+        padding: 0;
+        font-family: 'Inter', sans-serif;
+        font-size: 13px;
+        font-weight: 500;
+        color: var(--soft);
+        cursor: pointer;
+        transition: color 0.2s ease;
+      }
+
+      .v6-back-btn:hover { color: #FFFFFF; }
+
+      .v6-card {
+        border: 1px solid rgba(244, 240, 255, 0.2);
+        background: rgba(17, 10, 42, 0.72);
+        padding: 36px;
+        border-radius: 2px;
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+      }
+
+      .v6-card h1 {
+        margin: 0;
+        font-family: 'Inter', sans-serif;
+        font-weight: 600;
+        font-size: clamp(28px, 3.6vw, 40px);
+        line-height: 1.06;
+        letter-spacing: -0.025em;
+        color: var(--ink);
+      }
+
+      .v6-card-lead {
+        margin: 0;
+        font-size: 14px;
+        line-height: 1.6;
+        color: var(--soft);
+      }
+
+      .v6-alert {
+        margin-top: 20px;
+        border: 1px solid rgba(255, 122, 89, 0.6);
+        background: rgba(255, 122, 89, 0.12);
+        padding: 12px 16px;
+        font-size: 13px;
+        color: #FFD7CB;
+      }
+
+      .v6-form { margin-top: 24px; display: grid; gap: 20px; }
+
+      .v6-label {
+        display: block;
+        font-size: 13px;
+        font-weight: 500;
+        color: var(--ink);
+        margin-bottom: 6px;
+      }
+
+      .hm-input {
+        width: 100%;
+        min-height: 44px;
+        padding: 10px 14px;
+        background: rgba(17, 10, 42, 0.72);
+        border: 1px solid rgba(244, 240, 255, 0.24);
+        border-radius: 2px;
+        color: var(--ink);
+        font-family: 'Inter', sans-serif;
+        font-size: 14px;
+        transition: border-color 0.25s var(--ease);
+      }
+
+      .hm-input::placeholder { color: rgba(232, 226, 255, 0.42); }
+      .hm-input:focus { outline: none; border-color: var(--ember); }
+
+      textarea.hm-input { resize: vertical; }
+
+      .v6-err {
+        margin: 6px 0 0;
+        font-size: 12.5px;
+        color: #FFB39E;
+      }
+
+      .v6-reg-foot {
+        margin-top: 24px;
+        padding-top: 16px;
+        border-top: 1px solid rgba(244, 240, 255, 0.12);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 12.5px;
+        color: rgba(232, 226, 255, 0.62);
+      }
+
+      .v6-summary {
+        margin: 24px 0 0;
+        border: 1px solid rgba(244, 240, 255, 0.18);
+      }
+
+      .v6-summary-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 12px 16px;
+        font-size: 13.5px;
+        border-top: 1px solid rgba(244, 240, 255, 0.12);
+      }
+
+      .v6-summary-row:first-child { border-top: 0; }
+      .v6-summary-row dt { color: rgba(232, 226, 255, 0.6); }
+      .v6-summary-row dd { margin: 0; color: var(--ink); text-align: right; max-width: 62%; }
+
+      .v6-actions {
+        margin-top: 28px;
+        padding-top: 16px;
+        border-top: 1px solid rgba(244, 240, 255, 0.12);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .v6-change-box {
+        margin-top: 20px;
+        padding-top: 16px;
+        border-top: 1px solid rgba(244, 240, 255, 0.1);
+      }
+
+      .v6-link-btn {
+        background: none;
+        border: 0;
+        padding: 0;
+        font-family: 'Inter', sans-serif;
+        font-size: 12.5px;
+        color: rgba(232, 226, 255, 0.68);
+        text-decoration: underline;
+        text-underline-offset: 4px;
+        cursor: pointer;
+        transition: color 0.2s ease;
+      }
+
+      .v6-link-btn:hover { color: #FFFFFF; }
+
+      .v6-status {
+        margin: 0 0 10px;
+        font-size: 12.5px;
+        color: #C8E9FF;
+      }
+
+      /* Footer below every page */
+      .v6-ryan-footer {
+        width: 100%;
+        padding: 18px 20px 20px;
+        text-align: center;
+        background: var(--night);
+        font-family: 'Inter', sans-serif;
+        font-size: 11px;
+        font-weight: 400;
+        letter-spacing: 0.04em;
+        color: rgba(180, 178, 194, 0.58);
+      }
+
+      /* Mobile */
+      @media (max-width: 767px) {
+        :root { --artH: max(calc(100vw * 1520 / 2688), 92svh); }
+        .hm-nav { height: 56px; padding: 0 20px; grid-template-columns: auto 1fr auto; }
+        .hm-nav-left { display: none; }
+        .hm-nav-logo { grid-column: 1; justify-self: start; }
+        .hm-nav-right { grid-column: 3; justify-self: end; }
+        .hm-art, .hm-band {
+          width: calc(var(--artH) * 2688 / 1520);
+          left: calc(50vw - var(--focus, 50) * (var(--artH) * 2688 / 1520) / 100);
+        }
+        .hm-hero-copy { top: calc(var(--artH) * 0.11); }
+        .hm-hero-h1 { --ls: 0.14em; font-size: 8.8vw; }
+        .hm-hero-sub { top: calc(var(--artH) * 0.305); font-size: 11px; letter-spacing: 0.42em; padding-left: 0.42em; }
+        .hm-copy:not(.hm-copy--finale) {
+          left: 20px !important;
+          right: 20px !important;
+          top: 24% !important;
+          width: auto !important;
+          max-width: none;
+          padding: 18px;
+          background: linear-gradient(rgba(17, 10, 42, 0.78), rgba(17, 10, 42, 0.5));
+          backdrop-filter: blur(2px);
+          -webkit-backdrop-filter: blur(2px);
+        }
+        .hm-copy:not(.hm-copy--finale) h2 { font-size: 30px; }
+        .hm-copy:not(.hm-copy--finale) p { font-size: 13.5px; }
+        .hm-copy--finale { top: 26%; left: 20px; right: 20px; transform: none; width: auto; padding: 0; background: none; }
+        .v6-card { padding: 24px; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .hm-glow, .hm-glow--cold, .hm-mist, .hm-moonglow { animation: none !important; }
+        .hm-lamp { display: none !important; }
+        .hm-btn, .hm-nav-link, .hm-nav-tickets { transition: none !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <header id="top-nav" class="hm-nav" aria-label="Main navigation">
+      <nav class="hm-nav-left" aria-label="Event sections">
+        <button type="button" class="hm-nav-link" data-section="evening">The Evening</button>
+        <button type="button" class="hm-nav-link" data-section="details">Details</button>
+        <button type="button" class="hm-nav-link" data-section="contact">Contact</button>
+      </nav>
+
+      <button type="button" class="hm-nav-logo" aria-label="Velocity 6.0 home" data-go="home">
+        <svg viewBox="0 0 26 24" width="26" height="24" aria-hidden="true">
+          <polygon points="13,1 25,23 1,23" fill="#F4F0FF" />
+          <circle cx="13" cy="15.2" r="3.4" fill="#110A2A" />
+          <circle cx="14.4" cy="14.4" r="3" fill="#F4F0FF" />
+        </svg>
+      </button>
+
+      <div class="hm-nav-right">
+        <button type="button" class="hm-nav-tickets" data-go="register">Participate</button>
+      </div>
+    </header>
+
+    <!-- ======================== HOME VIEW ======================== -->
+    <div id="home-view">
+      <div id="lamp" class="hm-lamp" aria-hidden="true"></div>
+
+      <div id="scroller" class="hm-scroller">
+        <!-- SCENE 1: HERO -->
+        <section id="top" class="hm-scene hm-scene--hero" style="--focus: 50;">
+          <div
+            id="hero-art"
+            class="hm-art"
+            style="--img: url('https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261029_023809_d6836117-c958-4680-aa43-1e1973fbc17c.png&w=2400&q=85');"
+          >
+            <div class="hm-art-bg"></div>
+            <div class="hm-moonglow" style="left: 50.2%; top: 25.6%; width: 21%;"></div>
+            <canvas class="hm-fall" data-kind="ghost" data-speed="1" style="left: 47.4%; top: 51%; width: 5.6%; height: 22%;"></canvas>
+            <div class="hm-mist" style="left: 50%; top: 73%; width: 22%; height: 9%;"></div>
+            <canvas class="hm-fall" data-kind="ghost" data-speed="1.15" style="left: 44%; top: 80%; width: 12.4%; height: 34%;"></canvas>
+            <div data-glows="heroWarm"></div>
+            <canvas class="hm-dust" data-kind="wisp" data-count="70"></canvas>
+            <div class="hm-ghost" data-ax="21" data-ay="30" data-sprite="ghost1" data-w="4.2"></div>
+            <div class="hm-ghost" data-ax="78" data-ay="21" data-sprite="ghost2" data-w="3.4"></div>
+            <div class="hm-ghost" data-ax="64" data-ay="44" data-sprite="ghost4" data-w="2.8"></div>
+            <div class="hm-ghost" data-ax="31" data-ay="53" data-sprite="ghost3" data-w="2.4"></div>
+            <div class="hm-bat" data-y0="10"></div>
+            <div class="hm-bat" data-y0="18"></div>
+            <div class="hm-bat" data-y0="26"></div>
+            <div class="hm-bat" data-y0="33"></div>
+          </div>
+
+          <div id="hero-copy" class="hm-hero-copy">
+            <h1 id="hero-h1" class="hm-hero-h1">
+              <span>V</span><span>E</span><span>L</span><span>O</span><span>C</span><span>I</span><span>T</span><span>Y</span><span>&nbsp;</span><span>6</span><span>.</span><span>0</span>
+            </h1>
+            <p id="hero-sub" class="hm-hero-sub">NEW YEAR EVENING</p>
+          </div>
+        </section>
+
+        <!-- SEAM 1 -->
+        <div class="hm-seam" style="--focus: 48;" aria-hidden="true">
+          <div class="hm-band">
+            <canvas class="hm-fall" data-kind="ghost" data-speed="1" data-seam="1" style="left: 44.8%; top: 2%; width: 10.4%; height: 90%;"></canvas>
+            <img class="hm-band-img" src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261029_025938_e54c50c3-9748-4d00-af68-886bef6e65e7.png&w=2400&q=85" alt="" referrerpolicy="no-referrer" />
+          </div>
+        </div>
+
+        <!-- SCENE 2: THE EVENING -->
+        <section id="evening" class="hm-scene" style="--focus: 48;">
+          <div
+            class="hm-art"
+            style="--img: url('https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261029_023812_40e3f5f5-a613-4a33-9c78-4cab8b04a992.png&w=2400&q=85');"
+          >
+            <div class="hm-art-bg"></div>
+            <canvas class="hm-fall" data-kind="ghost" data-speed="0.9" style="left: 40.6%; top: 0%; width: 17.2%; height: 90%;"></canvas>
+            <div class="hm-mist" style="left: 49%; top: 84%; width: 34%; height: 14%;"></div>
+            <div data-glows="storyCold"></div>
+            <div data-glows="storyWarm"></div>
+            <canvas class="hm-dust" data-kind="mote" data-count="50"></canvas>
+            <div class="hm-ghost" data-ax="30" data-ay="22" data-sprite="ghost4" data-w="2.6"></div>
+          </div>
+
+          <div class="hm-copy" data-reveal="1" style="left: 6.5%; top: 26%; width: 31%;">
+            <h2><span class="hm-ln"><span>The Evening</span></span></h2>
+            <span class="hm-rule" aria-hidden="true"></span>
+            <p><span class="hm-ln"><span>Velocity 6.0 is our New Year evening celebration at Kshijtij Apartments.</span></span></p>
+            <p><span class="hm-ln"><span>Join in from 7 p.m. to 9 p.m. — fill out the participation form to add your name and what you are interested in.</span></span></p>
+            <button type="button" class="hm-btn" data-go="register">Participate</button>
+          </div>
+        </section>
+
+        <!-- SEAM 2 -->
+        <div class="hm-seam" style="--focus: 40;" aria-hidden="true">
+          <div class="hm-band">
+            <canvas class="hm-fall" data-kind="ghost" data-speed="1" data-seam="1" style="left: 21.4%; top: 22%; width: 10.6%; height: 74%;"></canvas>
+            <img class="hm-band-img" src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261029_030022_7a86d576-94d5-4069-b515-62547af3b50c.png&w=2400&q=85" alt="" referrerpolicy="no-referrer" />
+          </div>
+        </div>
+
+        <!-- SCENE 3: DETAILS -->
+        <section id="details" class="hm-scene" style="--focus: 40;">
+          <div
+            class="hm-art"
+            style="--img: url('https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261029_023814_b2c8f33a-3c90-4aa1-bb91-cce7f0deb878.png&w=2400&q=85');"
+          >
+            <div class="hm-art-bg"></div>
+            <canvas class="hm-fall" data-kind="ghost" data-speed="1.05" style="left: 19.5%; top: 0%; width: 18%; height: 38%;"></canvas>
+            <div class="hm-mist" style="left: 31%; top: 33%; width: 22%; height: 10%;"></div>
+            <div data-glows="ritesWarm"></div>
+            <div data-glows="ritesCold"></div>
+            <canvas class="hm-dust" data-kind="spray" data-count="60" data-x="20" data-y="30" data-w="20" data-h="18"></canvas>
+          </div>
+
+          <div class="hm-copy" data-reveal="1" style="left: 55%; top: 24%; width: 40%;">
+            <h2><span class="hm-ln"><span>Event Details</span></span></h2>
+            <span class="hm-rule" aria-hidden="true"></span>
+            <h3 class="hm-after-rule"><span class="hm-ln"><span>Time.</span></span></h3>
+            <p><span class="hm-ln"><span>7 p.m. to 9 p.m.</span></span></p>
+            <h3><span class="hm-ln"><span>Venue.</span></span></h3>
+            <p><span class="hm-ln"><span>Kshijtij Apartments</span></span></p>
+          </div>
+        </section>
+
+        <!-- SEAM 3 -->
+        <div class="hm-seam" style="--focus: 66;" aria-hidden="true">
+          <div class="hm-band">
+            <canvas class="hm-fall" data-kind="ghost" data-speed="1" data-seam="1" style="left: 60.8%; top: 46%; width: 13.6%; height: 50%;"></canvas>
+            <img class="hm-band-img" src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261029_025940_a85237c9-d7e3-4c28-b1d9-71ad7d8cbca4.png&w=2400&q=85" alt="" referrerpolicy="no-referrer" />
+          </div>
+        </div>
+
+        <!-- SCENE 4: CONTACT -->
+        <section id="contact" class="hm-scene" style="--focus: 66;">
+          <div
+            class="hm-art"
+            style="--img: url('https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261029_023817_3e21faea-ad1c-4723-be92-9b22692094e1.png&w=2400&q=85');"
+          >
+            <div class="hm-art-bg"></div>
+            <canvas class="hm-fall" data-kind="ghost" data-speed="1" style="left: 67.4%; top: 0%; width: 11.8%; height: 37%;"></canvas>
+            <canvas class="hm-fall" data-kind="lava" data-speed="0.55" style="left: 62.3%; top: 66.5%; width: 1.8%; height: 25%;"></canvas>
+            <canvas class="hm-fall" data-kind="lava" data-speed="0.6" style="left: 69.4%; top: 66.5%; width: 1.8%; height: 25%;"></canvas>
+            <canvas class="hm-fall" data-kind="lava" data-speed="0.5" style="left: 76.5%; top: 66.5%; width: 1.8%; height: 25%;"></canvas>
+            <div data-glows="nightWarm"></div>
+            <div data-glows="nightCold"></div>
+            <canvas class="hm-dust" data-kind="bubble" data-count="22" data-x="60" data-y="8" data-w="24" data-h="28"></canvas>
+          </div>
+
+          <div class="hm-copy" data-reveal="1" style="left: 6.5%; top: 25%; width: 40%;">
+            <h2><span class="hm-ln"><span>Contact</span></span></h2>
+            <span class="hm-rule" aria-hidden="true"></span>
+            <h3 class="hm-after-rule"><span class="hm-ln"><span>Phone.</span></span></h3>
+            <p><span class="hm-ln"><span><a href="tel:+919883339684" class="hm-phone-link">+91 9883339684</a></span></span></p>
+            <h3><span class="hm-ln"><span>Participation.</span></span></h3>
+            <p><span class="hm-ln"><span>Enter your name, phone number, and whatever you are interested in using the form.</span></span></p>
+            <button type="button" class="hm-btn" data-go="register">Open participation form</button>
+          </div>
+        </section>
+
+        <!-- SEAM 4 -->
+        <div class="hm-seam" style="--focus: 45;" aria-hidden="true">
+          <div class="hm-band">
+            <img class="hm-band-img" src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261029_025942_debc2172-5187-4ad4-af0d-307c5e0277b5.png&w=2400&q=85" alt="" referrerpolicy="no-referrer" />
+          </div>
+        </div>
+
+        <!-- SCENE 5: FINALE -->
+        <section id="finale" class="hm-scene" style="--focus: 45;">
+          <div
+            class="hm-art"
+            style="--img: url('https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261029_023819_5b21be3d-159e-4d1d-a3b3-80339bc5d5f1.png&w=2400&q=85');"
+          >
+            <div class="hm-art-bg"></div>
+            <div class="hm-moonglow" style="left: 39.1%; top: 56.6%; width: 19%;"></div>
+            <canvas class="hm-dust" data-kind="shimmer" data-count="90" data-x="34" data-y="69" data-w="10" data-h="22"></canvas>
+            <div data-glows="finaleWarm"></div>
+            <div class="hm-ghost" data-ax="66" data-ay="26" data-sprite="ghost2" data-w="3"></div>
+            <div class="hm-ghost" data-ax="27" data-ay="38" data-sprite="ghost1" data-w="2.6"></div>
+            <div class="hm-bat" data-y0="26"></div>
+            <div class="hm-bat" data-y0="33"></div>
+            <div class="hm-bat" data-y0="39"></div>
+          </div>
+
+          <div class="hm-copy hm-copy--finale" data-reveal="1">
+            <h2><span class="hm-ln"><span>Velocity 6.0</span></span></h2>
+            <span class="hm-rule" aria-hidden="true"></span>
+            <div class="hm-btn-row">
+              <button type="button" class="hm-btn" data-go="register">Participate now</button>
+            </div>
+          </div>
+        </section>
+
+        <footer class="v6-ryan-footer">built by RAYAN</footer>
+      </div>
+    </div>
+
+    <!-- ======================== PARTICIPATION FORM VIEW ======================== -->
+    <div id="register-view" class="v6-reg-wrap is-hidden">
+      <main class="hm-subpage">
+        <div class="v6-reg-inner">
+          <button type="button" class="v6-back-btn" data-go="home">
+            <span aria-hidden="true">&larr;</span>
+            <span>Back to Velocity 6.0</span>
+          </button>
+
+          <section class="v6-card">
+            <div id="reg-form-panel">
+              <h1>Participation Form</h1>
+              <span class="hm-rule" aria-hidden="true"></span>
+              <p class="v6-card-lead">Velocity 6.0 &middot; 7 p.m. to 9 p.m. &middot; Kshijtij Apartments</p>
+
+              <div id="reg-submit-error" class="v6-alert is-hidden" role="alert"></div>
+
+              <form id="reg-form" class="v6-form" novalidate>
+                <div>
+                  <label for="reg-fullname" class="v6-label">Name</label>
+                  <input id="reg-fullname" name="fullName" type="text" autocomplete="name" placeholder="Your name" class="hm-input" />
+                  <p id="err-fullname" class="v6-err is-hidden" role="alert"></p>
+                </div>
+
+                <div>
+                  <label for="reg-phone" class="v6-label">Phone no.</label>
+                  <input id="reg-phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 98765 43210" class="hm-input" />
+                  <p id="err-phone" class="v6-err is-hidden" role="alert"></p>
+                </div>
+
+                <div>
+                  <label for="reg-interested" class="v6-label">Interested in</label>
+                  <input id="reg-interested" name="interestedIn" type="text" placeholder="Write whatever you are interested in" class="hm-input" />
+                  <p id="err-interested" class="v6-err is-hidden" role="alert"></p>
+                </div>
+
+                <div>
+                  <button id="reg-submit-btn" type="submit" class="hm-btn" style="width: 100%; height: 42px; margin-top: 4px;">
+                    Submit
+                  </button>
+                </div>
+              </form>
+
+              <div class="v6-reg-foot">
+                <span>Kshijtij Apartments</span>
+                <a href="tel:+919883339684" class="hm-phone-link">+91 9883339684</a>
+              </div>
+            </div>
+
+            <div id="reg-done-panel" class="is-hidden">
+              <h1>Submitted.</h1>
+              <span class="hm-rule" aria-hidden="true"></span>
+              <p class="v6-card-lead">Thank you for registering for Velocity 6.0. Your details have been received.</p>
+
+              <dl class="v6-summary">
+                <div class="v6-summary-row">
+                  <dt>Name</dt>
+                  <dd id="sum-name"></dd>
+                </div>
+                <div class="v6-summary-row">
+                  <dt>Phone no.</dt>
+                  <dd id="sum-phone"></dd>
+                </div>
+                <div class="v6-summary-row">
+                  <dt>Interested in</dt>
+                  <dd id="sum-interested"></dd>
+                </div>
+              </dl>
+
+              <div class="v6-actions">
+                <button id="reg-reset-btn" type="button" class="hm-btn hm-btn--ghost" style="margin-top: 0;">Submit another</button>
+                <button type="button" class="hm-btn" style="margin-top: 0;" data-go="home">Back to Velocity 6.0</button>
+              </div>
+
+              <div class="v6-change-box">
+                <p id="change-sent-msg" class="v6-status is-hidden" role="status">Your change or addition request has been sent.</p>
+                <button id="change-toggle-btn" type="button" class="v6-link-btn">Request change or addition</button>
+
+                <form id="change-form" class="is-hidden" style="margin-top: 10px; display: grid; gap: 10px;" novalidate>
+                  <label for="change-text" class="v6-label" style="margin-bottom: 0;">Whatever you want to change, just write it.</label>
+                  <textarea id="change-text" rows="3" placeholder="Whatever you want to change, just write it." class="hm-input"></textarea>
+                  <p id="change-err" class="v6-err is-hidden" role="alert"></p>
+                  <div style="display: flex; align-items: center; gap: 14px;">
+                    <button id="change-send-btn" type="submit" class="hm-btn" style="margin-top: 0; height: 36px;">Send request</button>
+                    <button id="change-cancel-btn" type="button" class="v6-link-btn" style="text-decoration: none;">Cancel</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <footer class="v6-ryan-footer">built by RAYAN</footer>
+    </div>
+
+    <script>
+      (function () {
+        'use strict';
+
+        // IMPORTANT: No private API keys or database credentials are stored in this static HTML file.
+        // Set BACKEND_BASE_URL to your deployed server origin (for example, your published AI Studio app URL)
+        // so participation forms and change requests are saved to the database and emailed automatically.
+        const BACKEND_BASE_URL = '';
+
+        const EASE = 'cubic-bezier(0.2, 0.8, 0.2, 1)';
+        const SHEET_W = 1024;
+        const SHEET_H = 688;
+        const SPRITE_CROPS = {
+          ghost1: [39, 103, 204, 221],
+          ghost2: [303, 122, 152, 212],
+          ghost3: [538, 125, 208, 201],
+          ghost4: [833, 70, 131, 280],
+        };
+
+        const GLOW_TABLES = {
+          heroWarm: [
+            { l: 4.8, t: 54.4, w: 4.6, d: '0s' }, { l: 18.5, t: 50.6, w: 3.6, d: '-0.7s' },
+            { l: 17.5, t: 69.4, w: 3.8, d: '-1.3s' }, { l: 25.9, t: 38.3, w: 2.6, d: '-0.4s' },
+            { l: 31.6, t: 42, w: 2.4, d: '-1.9s' }, { l: 30.4, t: 63, w: 2.4, d: '-0.9s' },
+            { l: 80, t: 36.7, w: 3, d: '-1.5s' }, { l: 85, t: 45.3, w: 3, d: '-0.3s' },
+            { l: 93.8, t: 53, w: 4.6, d: '-2.1s' }, { l: 87.8, t: 73, w: 3.8, d: '-1.1s' },
+            { l: 74.5, t: 61, w: 2.6, d: '-0.6s' }, { l: 67.2, t: 64.8, w: 2.6, d: '-1.7s' },
+          ],
+          storyCold: [
+            { l: 20.3, t: 69.8, w: 7, c: 1, d: '0s' }, { l: 72.5, t: 19, w: 5, c: 1, d: '-0.8s' },
+            { l: 80.4, t: 18.1, w: 4.4, c: 1, d: '-1.4s' }, { l: 76, t: 41.6, w: 5.6, c: 1, d: '-2.1s' },
+            { l: 85, t: 43.3, w: 4, c: 1, d: '-0.5s' }, { l: 70.5, t: 68.5, w: 4.4, c: 1, d: '-1.7s' },
+            { l: 77.3, t: 63.7, w: 4.4, c: 1, d: '-2.8s' }, { l: 85.3, t: 66.3, w: 4, c: 1, d: '-1.1s' },
+          ],
+          storyWarm: [
+            { l: 7.6, t: 85, w: 4.4, d: '-0.4s' }, { l: 13.2, t: 87, w: 3.2, d: '-1.6s' },
+            { l: 92.2, t: 84, w: 3.6, d: '-0.9s' },
+          ],
+          ritesWarm: [
+            { l: 12, t: 34, w: 4.2, d: '0s' }, { l: 37.5, t: 47.7, w: 4.2, d: '-0.8s' },
+            { l: 32.3, t: 52.6, w: 4.2, d: '-1.5s' }, { l: 11.7, t: 62.3, w: 4.2, d: '-2.2s' },
+            { l: 39, t: 78.2, w: 4.2, d: '-0.4s' }, { l: 61.4, t: 75, w: 2.4, d: '-1.1s' },
+            { l: 72.6, t: 75.4, w: 2.4, d: '-1.9s' }, { l: 91.5, t: 75.4, w: 2.4, d: '-0.6s' },
+          ],
+          ritesCold: [
+            { l: 64.5, t: 70.3, w: 9, c: 1, d: '-0.5s' }, { l: 88.5, t: 70.7, w: 9, c: 1, d: '-1.9s' },
+          ],
+          nightWarm: [
+            { l: 70, t: 93, w: 26, d: '0s' }, { l: 16.8, t: 78.2, w: 6, d: '-0.7s' },
+            { l: 27.8, t: 85.3, w: 4, d: '-1.8s' }, { l: 18, t: 66.3, w: 8, d: '-1.2s' },
+          ],
+          nightCold: [{ l: 73, t: 33, w: 14, c: 1, d: '-0.6s' }],
+          finaleWarm: [
+            { l: 29.9, t: 76.7, w: 3.4, d: '0s' }, { l: 32.9, t: 72.7, w: 2.4, d: '-0.5s' },
+            { l: 45.9, t: 72.7, w: 2.4, d: '-1.2s' }, { l: 48.3, t: 77.4, w: 3.6, d: '-1.9s' },
+            { l: 55.4, t: 81.8, w: 4, d: '-0.3s' }, { l: 58.1, t: 75.6, w: 3.2, d: '-1.4s' },
+            { l: 53.9, t: 72.2, w: 2.2, d: '-2.3s' }, { l: 62.5, t: 72.5, w: 2.2, d: '-0.8s' },
+            { l: 69.9, t: 80.9, w: 4, d: '-1.6s' }, { l: 74.9, t: 75.9, w: 3.2, d: '-0.9s' },
+            { l: 73, t: 72.3, w: 2.2, d: '-2.1s' }, { l: 79.1, t: 72.5, w: 2.2, d: '-1.1s' },
+            { l: 24.8, t: 72.1, w: 2.2, d: '-0.4s' }, { l: 7.8, t: 65.4, w: 5, d: '-1.7s' },
+            { l: 89.8, t: 76.9, w: 5, d: '-0.6s' },
+          ],
+        };
+
+        // Mount glows
+        document.querySelectorAll('[data-glows]').forEach(function (host) {
+          var key = host.getAttribute('data-glows');
+          var list = GLOW_TABLES[key] || [];
+          list.forEach(function (g) {
+            var el = document.createElement('div');
+            el.className = g.c ? 'hm-glow hm-glow--cold' : 'hm-glow';
+            el.style.left = g.l + '%';
+            el.style.top = g.t + '%';
+            el.style.width = g.w + '%';
+            if (g.d) el.style.animationDelay = g.d;
+            host.appendChild(el);
+          });
+        });
+
+        // Style ghost sprite crops
+        document.querySelectorAll('.hm-ghost').forEach(function (el) {
+          var crop = SPRITE_CROPS[el.getAttribute('data-sprite')];
+          if (!crop) return;
+          var x = crop[0], y = crop[1], w = crop[2], h = crop[3];
+          el.style.width = el.getAttribute('data-w') + '%';
+          el.style.aspectRatio = w + ' / ' + h;
+          el.style.backgroundSize = ((SHEET_W / w) * 100) + '% ' + ((SHEET_H / h) * 100) + '%';
+          el.style.backgroundPosition = ((x / (SHEET_W - w)) * 100) + '% ' + ((y / (SHEET_H - h)) * 100) + '%';
+        });
+
+        var homeView = document.getElementById('home-view');
+        var regView = document.getElementById('register-view');
+        var scroller = document.getElementById('scroller');
+        var heroArt = document.getElementById('hero-art');
+        var heroCopy = document.getElementById('hero-copy');
+        var heroH1 = document.getElementById('hero-h1');
+        var heroSub = document.getElementById('hero-sub');
+        var lamp = document.getElementById('lamp');
+        var currentView = 'home';
+
+        function syncBodyHeight() {
+          if (currentView === 'home') {
+            document.body.style.height = scroller.scrollHeight + 'px';
+          } else {
+            document.body.style.height = '';
+          }
+        }
+
+        function showView(view, sectionId) {
+          currentView = view;
+          if (view === 'register') {
+            homeView.classList.add('is-hidden');
+            regView.classList.remove('is-hidden');
+            document.body.style.height = '';
+            window.scrollTo({ top: 0, behavior: 'auto' });
+          } else {
+            regView.classList.add('is-hidden');
+            homeView.classList.remove('is-hidden');
+            layout();
+            if (sectionId && sectionId !== 'top') {
+              var sec = document.getElementById(sectionId);
+              if (sec) window.scrollTo({ top: sec.offsetTop, behavior: 'auto' });
+            } else {
+              window.scrollTo({ top: 0, behavior: 'auto' });
+            }
+          }
+        }
+
+        document.querySelectorAll('[data-go]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            showView(btn.getAttribute('data-go'), 'top');
+          });
+        });
+
+        document.querySelectorAll('[data-section]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            showView('home', btn.getAttribute('data-section'));
+          });
+        });
+
+        // Motion engine
+        var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var finePointer = window.matchMedia('(pointer: fine)').matches;
+
+        function createStreakSprite(kind, variant) {
+          var c = document.createElement('canvas');
+          c.width = 8;
+          c.height = 160;
+          var ctx = c.getContext('2d');
+          var g = ctx.createLinearGradient(0, 0, 0, 160);
+          if (kind === 'ghost') {
+            if (variant === 0) {
+              g.addColorStop(0, 'rgba(190,240,255,0)');
+              g.addColorStop(0.35, 'rgba(210,248,255,0.95)');
+              g.addColorStop(1, 'rgba(120,200,255,0)');
+            } else {
+              g.addColorStop(0, 'rgba(120,190,255,0)');
+              g.addColorStop(0.5, 'rgba(140,215,255,0.8)');
+              g.addColorStop(1, 'rgba(90,150,255,0)');
+            }
+          } else if (variant === 0) {
+            g.addColorStop(0, 'rgba(255,190,80,0)');
+            g.addColorStop(0.4, 'rgba(255,236,150,1)');
+            g.addColorStop(1, 'rgba(255,120,30,0)');
+          } else {
+            g.addColorStop(0, 'rgba(255,120,30,0)');
+            g.addColorStop(0.5, 'rgba(255,150,50,0.9)');
+            g.addColorStop(1, 'rgba(255,80,20,0)');
+          }
+          ctx.fillStyle = g;
+          ctx.fillRect(0, 0, 8, 160);
+          return c;
+        }
+
+        function seeded(seed) {
+          var s = seed % 2147483647;
+          if (s <= 0) s += 2147483646;
+          return function () {
+            s = (s * 16807) % 2147483647;
+            return (s - 1) / 2147483646;
+          };
+        }
+
+        var sprites = {
+          ghost: [createStreakSprite('ghost', 0), createStreakSprite('ghost', 1)],
+          lava: [createStreakSprite('lava', 0), createStreakSprite('lava', 1)],
+        };
+
+        var falls = Array.from(scroller.querySelectorAll('canvas.hm-fall')).map(function (canvas) {
+          return {
+            canvas: canvas,
+            ctx: canvas.getContext('2d'),
+            kind: canvas.getAttribute('data-kind') === 'lava' ? 'lava' : 'ghost',
+            speed: Number(canvas.getAttribute('data-speed') || '1'),
+            isSeam: canvas.getAttribute('data-seam') === '1',
+            w: 0, h: 0, streaks: [],
+          };
+        });
+
+        function populateFall(entry, seedIdx) {
+          var rw = entry.canvas.offsetWidth || 10;
+          var rh = entry.canvas.offsetHeight || 10;
+          var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+          entry.w = rw; entry.h = rh;
+          entry.canvas.width = Math.max(1, Math.round(rw * dpr));
+          entry.canvas.height = Math.max(1, Math.round(rh * dpr));
+          entry.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          var rand = seeded(101 + seedIdx * 97);
+          var count = entry.kind === 'ghost' ? Math.max(10, Math.round(rw / 2.2) * 2) : Math.max(8, Math.round(rw / 3) * 3);
+          entry.streaks = [];
+          for (var i = 0; i < count; i++) {
+            var isG = entry.kind === 'ghost';
+            var len = isG ? 60 + rand() * 220 : 30 + rand() * 70;
+            entry.streaks.push({
+              xFrac: isG ? rand() : 0.25 + rand() * 0.5,
+              w: isG ? 0.8 + rand() * 3.2 : 1 + rand() * 2.2,
+              len: len,
+              v: isG ? 420 + rand() * 340 : 195 + rand() * 155,
+              phase: rand() * (rh + len),
+              alpha: 0.18 + rand() * 0.55,
+              spriteIdx: rand() < 0.45 ? 0 : 1,
+            });
+          }
+        }
+
+        var dusts = Array.from(scroller.querySelectorAll('canvas.hm-dust')).map(function (canvas, idx) {
+          var kind = canvas.getAttribute('data-kind') || 'wisp';
+          var count = Number(canvas.getAttribute('data-count') || '40');
+          var hasBox = canvas.hasAttribute('data-x');
+          var rand = seeded(503 + idx * 131);
+          var particles = [];
+          for (var i = 0; i < count; i++) {
+            particles.push({
+              u: kind === 'wisp' ? 0.2 + rand() * 0.6 : rand(),
+              v: kind === 'wisp' ? 0.35 + rand() * 0.63 : rand(),
+              r: rand(),
+              phase: rand() * Math.PI * 2,
+              speed: 0.4 + rand() * 0.8,
+            });
+          }
+          return {
+            canvas: canvas,
+            ctx: canvas.getContext('2d'),
+            kind: kind,
+            box: hasBox ? {
+              x: Number(canvas.getAttribute('data-x')),
+              y: Number(canvas.getAttribute('data-y')),
+              w: Number(canvas.getAttribute('data-w')),
+              h: Number(canvas.getAttribute('data-h')),
+            } : null,
+            w: 0, h: 0, particles: particles,
+          };
+        });
+
+        function sizeDust(entry) {
+          var rw = entry.canvas.offsetWidth || 10;
+          var rh = entry.canvas.offsetHeight || 10;
+          var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+          entry.w = rw; entry.h = rh;
+          entry.canvas.width = Math.max(1, Math.round(rw * dpr));
+          entry.canvas.height = Math.max(1, Math.round(rh * dpr));
+          entry.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        var ghosts = Array.from(scroller.querySelectorAll('.hm-ghost')).map(function (el, i) {
+          return {
+            el: el,
+            artEl: el.closest('.hm-art'),
+            anchorX: Number(el.getAttribute('data-ax') || '50'),
+            anchorY: Number(el.getAttribute('data-ay') || '50'),
+            phase: i * 1.43 + 0.5,
+            pushX: 0, pushY: 0,
+          };
+        });
+
+        var bats = Array.from(scroller.querySelectorAll('.hm-bat')).map(function (el, i) {
+          var rand = seeded(809 + i * 53);
+          var sizePct = 1.6 + rand() * 1.6;
+          el.style.width = sizePct + '%';
+          return {
+            el: el,
+            artEl: el.closest('.hm-art'),
+            y0: Number(el.getAttribute('data-y0') || '20'),
+            amp: 1 + rand() * 3,
+            dur: 9 + rand() * 7,
+            offset: rand(),
+            flapHz: 8 + rand() * 4,
+            isDown: false,
+          };
+        });
+
+        function layout() {
+          syncBodyHeight();
+          falls.forEach(populateFall);
+          dusts.forEach(sizeDust);
+        }
+        layout();
+        window.addEventListener('resize', layout);
+
+        // Load intro animations
+        if (!reduced) {
+          heroH1.querySelectorAll(':scope > span').forEach(function (sp, i) {
+            sp.animate([{ transform: 'translateY(110%)' }, { transform: 'translateY(0)' }], {
+              duration: 1200, delay: 250 + i * 70, easing: EASE, fill: 'backwards',
+            });
+          });
+          heroSub.animate([
+            { letterSpacing: '1.4em', paddingLeft: '1.4em', transform: 'translateY(14px)', clipPath: 'inset(0 50% 0 50%)' },
+            { letterSpacing: '0.62em', paddingLeft: '0.62em', transform: 'translateY(0)', clipPath: 'inset(0 0% 0 0%)' },
+          ], { duration: 1600, delay: 900, easing: EASE, fill: 'backwards' });
+          heroArt.animate([{ transform: 'scale(1.09)' }, { transform: 'scale(1)' }], {
+            duration: 2600, easing: EASE, composite: 'add',
+          });
+        }
+
+        // Line-mask reveals
+        var copyBlocks = Array.from(scroller.querySelectorAll('.hm-copy[data-reveal]'));
+        var revealed = new Set();
+        if (!reduced) {
+          copyBlocks.forEach(function (block) {
+            block.querySelectorAll('.hm-ln > span').forEach(function (sp) { sp.style.transform = 'translateY(105%)'; });
+            var rule = block.querySelector('.hm-rule');
+            if (rule) rule.style.transform = 'scaleX(0)';
+          });
+        }
+
+        function triggerReveal(block) {
+          if (revealed.has(block)) return;
+          revealed.add(block);
+          if (reduced) return;
+          block.querySelectorAll('.hm-ln > span').forEach(function (sp, i) {
+            sp.style.transform = '';
+            sp.animate([{ transform: 'translateY(105%)' }, { transform: 'translateY(0)' }], {
+              duration: 1000, delay: i * 80, easing: EASE, fill: 'backwards',
+            });
+          });
+          var rule = block.querySelector('.hm-rule');
+          if (rule) {
+            rule.style.transform = '';
+            rule.animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }], {
+              duration: 1100, delay: 160, easing: EASE, fill: 'backwards',
+            });
+          }
+        }
+
+        var ptrX = -9999, ptrY = -9999;
+        var lampX = window.innerWidth * 0.5, lampY = window.innerHeight * 0.4;
+        window.addEventListener('pointermove', function (e) { ptrX = e.clientX; ptrY = e.clientY; }, { passive: true });
+        window.addEventListener('pointerleave', function () { ptrX = -9999; ptrY = -9999; }, { passive: true });
+
+        function drawFall(entry, t) {
+          var ctx = entry.ctx, w = entry.w, h = entry.h;
+          if (w <= 0 || h <= 0) return;
+          ctx.globalCompositeOperation = 'source-over';
+          ctx.clearRect(0, 0, w, h);
+          if (entry.isSeam) {
+            var bg = ctx.createLinearGradient(0, 0, w, 0);
+            bg.addColorStop(0, 'rgba(80,150,255,0)');
+            bg.addColorStop(0.18, 'rgba(90,175,255,0.7)');
+            bg.addColorStop(0.5, 'rgba(175,238,255,0.96)');
+            bg.addColorStop(0.82, 'rgba(90,175,255,0.7)');
+            bg.addColorStop(1, 'rgba(80,150,255,0)');
+            ctx.fillStyle = bg;
+            ctx.fillRect(0, 0, w, h);
+          }
+          ctx.globalCompositeOperation = 'lighter';
+          var set = sprites[entry.kind];
+          for (var i = 0; i < entry.streaks.length; i++) {
+            var s = entry.streaks[i];
+            var span = h + s.len;
+            var y = ((t * s.v * entry.speed + s.phase) % span) - s.len;
+            var x = s.xFrac * w;
+            var edgeDim = entry.kind === 'ghost' ? Math.max(0.25, 1 - Math.pow(Math.abs(s.xFrac - 0.5) * 2, 2) * 0.6) : 1;
+            ctx.globalAlpha = s.alpha * edgeDim;
+            ctx.drawImage(set[s.spriteIdx], x - s.w * 0.5, y, s.w, s.len);
+            ctx.drawImage(set[s.spriteIdx], x - s.w * 0.5, y - span, s.w, s.len);
+          }
+          ctx.globalAlpha = 1;
+        }
+
+        function drawDust(entry, t) {
+          var ctx = entry.ctx, w = entry.w, h = entry.h;
+          if (w <= 0 || h <= 0) return;
+          ctx.clearRect(0, 0, w, h);
+          var box = entry.box;
+          var bx = box ? (box.x / 100) * w : 0;
+          var by = box ? (box.y / 100) * h : 0;
+          var bw = box ? (box.w / 100) * w : w;
+          var bh = box ? (box.h / 100) * h : h;
+          for (var i = 0; i < entry.particles.length; i++) {
+            var p = entry.particles[i];
+            if (entry.kind === 'wisp') {
+              var rise = ((t * 0.02 * p.speed + (0.98 - p.v)) % 0.63) / 0.63;
+              var v = 0.98 - rise * 0.63;
+              var sway = Math.sin(t * 0.9 + p.phase) * 0.012;
+              var a = Math.min(1, rise / 0.25) * Math.abs(Math.sin(2 * t + p.phase)) * 0.85;
+              ctx.fillStyle = 'rgba(190,240,255,' + a.toFixed(3) + ')';
+              ctx.beginPath();
+              ctx.arc((p.u + sway) * w, v * h, 0.8 + p.r * 1.8, 0, Math.PI * 2);
+              ctx.fill();
+            } else if (entry.kind === 'mote') {
+              var mv = (p.v - t * 0.008 * p.speed + 100) % 1;
+              var ms = Math.sin(t * 0.7 + p.phase) * 0.02;
+              ctx.fillStyle = 'rgba(170,225,255,' + (0.25 + p.r * 0.5).toFixed(3) + ')';
+              ctx.beginPath();
+              ctx.arc(((p.u + ms + 1) % 1) * w, mv * h, 0.6 + p.r * 1.4, 0, Math.PI * 2);
+              ctx.fill();
+            } else if (entry.kind === 'spray') {
+              var life = (t * p.speed * 0.8 + p.phase) % 1;
+              var sx = bx + bw * 0.5 + (p.r - 0.5) * 0.6 * bw * life + (p.u - 0.5) * bw * 0.35;
+              var sy = by + life * life * 0.9 * bh;
+              ctx.fillStyle = 'rgba(200,245,255,' + (Math.max(0, 1 - life) * 0.9).toFixed(3) + ')';
+              ctx.beginPath();
+              ctx.arc(sx, sy, 0.7 + p.r * 1.6, 0, Math.PI * 2);
+              ctx.fill();
+            } else if (entry.kind === 'bubble') {
+              var bl = (t * p.speed * 0.16 + p.phase) % 1;
+              var rad = (2 + p.r * 7) * (w / 1440);
+              var ba = Math.sin(bl * Math.PI) * 0.9;
+              if (ba <= 0.02 || rad <= 0.2) continue;
+              var px = bx + p.u * bw + Math.sin(1.4 * t + p.phase) * 0.03 * bw;
+              var py = by + bh * (1 - bl);
+              var gr = ctx.createRadialGradient(px, py, 0, px, py, rad);
+              gr.addColorStop(0, 'rgba(255,240,180,' + ba.toFixed(3) + ')');
+              gr.addColorStop(0.55, 'rgba(255,170,70,' + (ba * 0.55).toFixed(3) + ')');
+              gr.addColorStop(1, 'rgba(255,140,40,0)');
+              ctx.fillStyle = gr;
+              ctx.beginPath();
+              ctx.arc(px, py, rad, 0, Math.PI * 2);
+              ctx.fill();
+            } else if (entry.kind === 'shimmer') {
+              var sp = 0.3 + p.v * 0.7;
+              var shx = bx + bw * (0.5 + (p.u - 0.5) * sp);
+              var shy = by + p.v * bh;
+              var gl = (12 + p.r * 20) * (w / 1440);
+              var sa = Math.max(0, Math.sin(t * (1.2 + 2 * p.r) + p.phase)) * 0.8;
+              if (sa <= 0.02) continue;
+              ctx.fillStyle = 'rgba(255,240,205,' + sa.toFixed(3) + ')';
+              ctx.fillRect(shx - gl * 0.5, shy, gl, 1.2);
+            }
+          }
+        }
+
+        var curScroll = window.scrollY;
+        var lastTime = performance.now();
+        var startTime = lastTime;
+
+        function tick(now) {
+          var dt = Math.min(0.05, Math.max(0.001, (now - lastTime) / 1000));
+          lastTime = now;
+          if (currentView === 'home') {
+            var t = (now - startTime) / 1000;
+            var vh = window.innerHeight;
+            var target = window.scrollY;
+            curScroll = reduced ? target : (Math.abs(target - curScroll) < 0.05 ? target : curScroll + (target - curScroll) * (1 - Math.exp(-7.5 * dt)));
+            scroller.style.transform = 'translate3d(0, ' + (-curScroll) + 'px, 0)';
+
+            var heroH = heroArt.offsetHeight || vh;
+            var hp = Math.max(0, Math.min(1, curScroll / heroH));
+            heroArt.style.transform = 'translate3d(0, ' + (curScroll * 0.32) + 'px, 0)';
+            heroCopy.style.transform = 'translate3d(0, ' + (curScroll * 0.55) + 'px, 0)';
+            heroH1.style.setProperty('--lsx', (hp * 0.18).toFixed(4) + 'em');
+
+            copyBlocks.forEach(function (block) {
+              if (!revealed.has(block) && block.getBoundingClientRect().top <= vh * 0.8) {
+                triggerReveal(block);
+              }
+            });
+
+            if (!reduced) {
+              falls.forEach(function (f) {
+                var r = f.canvas.getBoundingClientRect();
+                if (r.bottom >= -50 && r.top <= vh + 50) drawFall(f, t);
+              });
+              dusts.forEach(function (d) {
+                var r = d.canvas.getBoundingClientRect();
+                if (r.bottom >= -50 && r.top <= vh + 50) drawDust(d, t);
+              });
+              var easePush = 1 - Math.exp(-3 * dt);
+              ghosts.forEach(function (g) {
+                var ar = g.artEl.getBoundingClientRect();
+                if (ar.bottom < -120 || ar.top > vh + 120) return;
+                var aw = g.artEl.offsetWidth, ah = g.artEl.offsetHeight;
+                var bx = (g.anchorX / 100) * aw + Math.sin(0.35 * t + g.phase) * 0.012 * aw;
+                var by = (g.anchorY / 100) * ah + Math.sin(0.9 * t + g.phase) * 0.014 * ah;
+                var tx = 0, ty = 0;
+                if (ptrX > -5000) {
+                  var dx = ar.left + bx - ptrX, dy = ar.top + by - ptrY;
+                  var dist = Math.hypot(dx, dy);
+                  if (dist < 260 && dist > 0.01) {
+                    var force = Math.pow(1 - dist / 260, 1.5) * 90;
+                    tx = (dx / dist) * force; ty = (dy / dist) * force;
+                  }
+                }
+                g.pushX += (tx - g.pushX) * easePush;
+                g.pushY += (ty - g.pushY) * easePush;
+                var rot = Math.sin(0.7 * t + g.phase) * 6 + g.pushX * 0.05;
+                g.el.style.transform = 'translate3d(' + (bx + g.pushX) + 'px, ' + (by + g.pushY) + 'px, 0) translate(-50%, -50%) rotate(' + rot.toFixed(2) + 'deg)';
+              });
+              bats.forEach(function (b, i) {
+                var ar = b.artEl.getBoundingClientRect();
+                if (ar.bottom < -80 || ar.top > vh + 80) return;
+                var aw = b.artEl.offsetWidth, ah = b.artEl.offsetHeight;
+                var p = ((t / b.dur) + b.offset) % 1;
+                var x = (-0.08 + p * 1.16) * aw;
+                var y = ((b.y0 + Math.sin(p * 9 + b.offset * 6) * b.amp) / 100) * ah;
+                b.el.style.transform = 'translate3d(' + x + 'px, ' + y + 'px, 0) translate(-50%, -50%)';
+                var down = Math.floor(t * b.flapHz + i) % 2 === 1;
+                if (down !== b.isDown) { b.isDown = down; b.el.classList.toggle('is-down', down); }
+              });
+              if (finePointer) {
+                var lx = ptrX > -5000 ? ptrX : lampX;
+                var ly = ptrY > -5000 ? ptrY : lampY;
+                var el = 1 - Math.exp(-10 * dt);
+                lampX += (lx - lampX) * el;
+                lampY += (ly - lampY) * el;
+                lamp.style.transform = 'translate3d(' + (lampX - 260) + 'px, ' + (lampY - 260) + 'px, 0)';
+              }
+            }
+          }
+          requestAnimationFrame(tick);
+        }
+
+        if (reduced) {
+          falls.forEach(function (f) { drawFall(f, 0); });
+          dusts.forEach(function (d) { drawDust(d, 0); });
+          ghosts.forEach(function (g) {
+            g.el.style.transform = 'translate3d(' + ((g.anchorX / 100) * g.artEl.offsetWidth) + 'px, ' + ((g.anchorY / 100) * g.artEl.offsetHeight) + 'px, 0) translate(-50%, -50%)';
+          });
+          bats.forEach(function (b) {
+            b.el.style.transform = 'translate3d(' + ((0.18 + b.offset * 0.6) * b.artEl.offsetWidth) + 'px, ' + ((b.y0 / 100) * b.artEl.offsetHeight) + 'px, 0) translate(-50%, -50%)';
+          });
+          window.addEventListener('scroll', function () {
+            if (currentView === 'home') scroller.style.transform = 'translate3d(0, ' + (-window.scrollY) + 'px, 0)';
+          }, { passive: true });
+        } else {
+          requestAnimationFrame(tick);
+        }
+
+        // Participation form & change-request logic
+        var savedRecord = null;
+        var regForm = document.getElementById('reg-form');
+        var regFormPanel = document.getElementById('reg-form-panel');
+        var regDonePanel = document.getElementById('reg-done-panel');
+        var regSubmitError = document.getElementById('reg-submit-error');
+        var regSubmitBtn = document.getElementById('reg-submit-btn');
+        var changeToggleBtn = document.getElementById('change-toggle-btn');
+        var changeForm = document.getElementById('change-form');
+        var changeText = document.getElementById('change-text');
+        var changeErr = document.getElementById('change-err');
+        var changeSentMsg = document.getElementById('change-sent-msg');
+        var changeSendBtn = document.getElementById('change-send-btn');
+
+        function setErr(id, msg) {
+          var el = document.getElementById(id);
+          if (!el) return;
+          if (msg) { el.textContent = msg; el.classList.remove('is-hidden'); }
+          else { el.textContent = ''; el.classList.add('is-hidden'); }
+        }
+
+        regForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          regSubmitError.classList.add('is-hidden');
+          var fullName = document.getElementById('reg-fullname').value.trim();
+          var phone = document.getElementById('reg-phone').value.trim();
+          var interestedIn = document.getElementById('reg-interested').value.trim();
+
+          var ok = true;
+          if (fullName.length < 2) { setErr('err-fullname', 'Please enter your name.'); ok = false; } else setErr('err-fullname', '');
+          if (phone.replace(/\D/g, '').length < 7) { setErr('err-phone', 'Please enter a valid phone number.'); ok = false; } else setErr('err-phone', '');
+          if (!interestedIn) { setErr('err-interested', 'Please write what you are interested in.'); ok = false; } else setErr('err-interested', '');
+          if (!ok) return;
+
+          if (!BACKEND_BASE_URL) {
+            regSubmitError.textContent = 'Form submission requires a live backend server. Set BACKEND_BASE_URL inside this file to connect it to your server — API keys are intentionally not stored in static HTML.';
+            regSubmitError.classList.remove('is-hidden');
+            return;
+          }
+
+          regSubmitBtn.disabled = true;
+          regSubmitBtn.textContent = 'Submitting…';
+          fetch(BACKEND_BASE_URL.replace(/\/$/, '') + '/api/registrations', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ fullName: fullName, phone: phone, interestedIn: interestedIn }),
+          })
+            .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+            .then(function (res) {
+              if (!res.ok || !res.d.registration) {
+                regSubmitError.textContent = res.d.error || 'Could not save your participation details.';
+                regSubmitError.classList.remove('is-hidden');
+                return;
+              }
+              savedRecord = res.d.registration;
+              document.getElementById('sum-name').textContent = savedRecord.fullName;
+              document.getElementById('sum-phone').textContent = savedRecord.phone;
+              document.getElementById('sum-interested').textContent = savedRecord.interestedIn;
+              regFormPanel.classList.add('is-hidden');
+              regDonePanel.classList.remove('is-hidden');
+              changeForm.classList.add('is-hidden');
+              changeToggleBtn.classList.remove('is-hidden');
+              changeSentMsg.classList.add('is-hidden');
+            })
+            .catch(function () {
+              regSubmitError.textContent = 'Network error while saving your details. Please try again.';
+              regSubmitError.classList.remove('is-hidden');
+            })
+            .finally(function () {
+              regSubmitBtn.disabled = false;
+              regSubmitBtn.textContent = 'Submit';
+            });
+        });
+
+        document.getElementById('reg-reset-btn').addEventListener('click', function () {
+          savedRecord = null;
+          regForm.reset();
+          regDonePanel.classList.add('is-hidden');
+          regFormPanel.classList.remove('is-hidden');
+          changeText.value = '';
+          setErr('change-err', '');
+        });
+
+        changeToggleBtn.addEventListener('click', function () {
+          changeToggleBtn.classList.add('is-hidden');
+          changeForm.classList.remove('is-hidden');
+          setErr('change-err', '');
+        });
+
+        document.getElementById('change-cancel-btn').addEventListener('click', function () {
+          changeForm.classList.add('is-hidden');
+          changeToggleBtn.classList.remove('is-hidden');
+          setErr('change-err', '');
+        });
+
+        changeForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          if (!savedRecord) return;
+          var msg = changeText.value.trim();
+          if (!msg) { setErr('change-err', 'Please write whatever you want to change or add.'); return; }
+          if (msg.length > 1000) { setErr('change-err', 'Please keep your message under 1000 characters.'); return; }
+          setErr('change-err', '');
+
+          if (!BACKEND_BASE_URL) {
+            setErr('change-err', 'Sending change requests requires a live backend server.');
+            return;
+          }
+
+          changeSendBtn.disabled = true;
+          changeSendBtn.textContent = 'Sending…';
+          fetch(BACKEND_BASE_URL.replace(/\/$/, '') + '/api/registrations/change', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              registrationId: savedRecord.id,
+              fullName: savedRecord.fullName,
+              phone: savedRecord.phone,
+              message: msg,
+            }),
+          })
+            .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+            .then(function (res) {
+              if (!res.ok) { setErr('change-err', res.d.error || 'Could not send your request.'); return; }
+              changeText.value = '';
+              changeForm.classList.add('is-hidden');
+              changeToggleBtn.classList.remove('is-hidden');
+              changeSentMsg.classList.remove('is-hidden');
+            })
+            .catch(function () { setErr('change-err', 'Network error while sending your request.'); })
+            .finally(function () {
+              changeSendBtn.disabled = false;
+              changeSendBtn.textContent = 'Send request';
+            });
+        });
+      })();
+    </script>
+  </body>
+</html>
